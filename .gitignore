@@ -1,0 +1,6 @@
+*.log
+*.tmp
+*.bak
+*.local.ps1
+chrome-profile*/
+firefox-profile*/
